@@ -1,5 +1,5 @@
 // Brew Journal service worker. Bump VERSION whenever you upload a new index.html.
-const VERSION = 'brew-journal-v1';
+const VERSION = 'brew-journal-v6';
 const FONTS = 'brew-journal-fonts';
 const CORE = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png'];
 

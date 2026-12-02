@@ -42,6 +42,9 @@ Foto kantong tidak ikut pindah karena tersimpan di Claude. Unggah ulang fotonya 
 | Tempat data | Akun Claude, sinkron HP–laptop | Hanya di HP ini |
 | Tanpa internet | Tidak bisa | Bisa |
 | Ask Claude | Ada | Tidak ada |
+| Scan label kantong | Ada | Tidak ada |
+| Rekap mingguan | Ada (tugas terjadwal tiap Minggu) | Tidak ada |
+| Teknik bawaan, skala resep, cupping, kalkulator air, kalender | Ada | Ada |
 | Backup | File atau salin teks | Langsung jadi file |
 | Share card | Simpan gambar | Bisa langsung dibagikan ke WhatsApp/Instagram |
 | Foto kantong | Disimpan di Claude | Disimpan di HP, ikut masuk file backup |
@@ -54,7 +57,7 @@ Foto kantong tidak ikut pindah karena tersimpan di Claude. Unggah ulang fotonya 
 ## Memperbarui aplikasi
 
 1. Ganti `index.html` dengan versi baru di GitHub.
-2. Buka `sw.js`, ubah `brew-journal-v1` menjadi `brew-journal-v2` (naikkan angkanya tiap kali update), lalu commit.
+2. Buka `sw.js` dan naikkan angka versinya (misalnya `brew-journal-v6` menjadi `brew-journal-v7`) setiap kali update, lalu commit.
 3. Buka aplikasinya dua kali. Versi baru akan aktif, dan data tetap aman.
 
 ## Mau file APK?
